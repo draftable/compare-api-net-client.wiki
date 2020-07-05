@@ -8,10 +8,10 @@ Instructions assume a correctly configured development environment.
 
 # Releasing
 
-1. Change to the `src\Draftable.CompareAPI.Client` directory
+1. Change to the `src\Draftable.CompareAPI.Client` directory.
 1. Compile the project: `dotnet build -c Release -p:Version=X.Y.Z`
 1. Build the NuGet package: `dotnet pack -c Release -p:Version=X.Y.Z`
-1. [Upload the new release](https://www.nuget.org/packages/manage/upload)
+1. [Upload the new release](https://www.nuget.org/packages/manage/upload).
 
 # Post-release
 
