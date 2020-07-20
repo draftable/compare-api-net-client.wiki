@@ -17,3 +17,4 @@ Instructions assume a correctly configured development environment.
 
 1. Add a new Git tag corresponding to the release.
 1. Fast-forward the `stable` branch to match `master`.
+1. Update any internal repositories to use the new version.
