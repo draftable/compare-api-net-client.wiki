@@ -11,7 +11,7 @@ Instructions assume a correctly configured development environment.
 1. Change to the `src\Draftable.CompareAPI.Client` directory.
 1. Compile the project: `dotnet build -c Release -p:Version=X.Y.Z`
 1. Build the NuGet package: `dotnet pack -c Release -p:Version=X.Y.Z`
-1. Test the package locally: set up a Nuget repository in a local directory with `nuget add C:\newly\built\package.nupkg -Source C:\local-nuget-feed`
+1. Test the package locally: set up a Nuget repository in a local directory: `nuget add C:\newly\built\package.nupkg -Source C:\local-nuget-feed`
 1. [Upload the new release](https://www.nuget.org/packages/manage/upload).
 
 # Post-release
